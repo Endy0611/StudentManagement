@@ -117,11 +117,11 @@ public class Main {
         System.out.printf("║ ID: %-42s ║\n", s.getStudentId());
         System.out.printf("║ Name: %-40s ║\n", s.getName());
         System.out.println("╠════════════════════════════════════════════════╣");
-        System.out.println("║ Subject                          Grade         ║");
+        System.out.println("║ Subject                                 Grade  ║");
         System.out.println("╠════════════════════════════════════════════════╣");
 
         for (Map.Entry<String, Double> entry : s.getGrades().entrySet()) {
-            System.out.printf("║ %-30s %8.2f        ║\n", entry.getKey(), entry.getValue());
+            System.out.printf("║ %-35s %8.2f   ║\n", entry.getKey(), entry.getValue());
         }
 
         System.out.println("╠════════════════════════════════════════════════╣");
